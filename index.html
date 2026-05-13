@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diya Anjana — Computer Engineer & Data Science Enthusiast</title>
+  <meta name="description" content="Portfolio of Diya Anjana — Computer Engineer and MSc Data Science student building Flutter apps, ML systems, and full-stack solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader"><div class="loader-ring"></div></div>
+
+  <!-- Animated background shapes -->
+  <div class="bg-shapes" aria-hidden="true">
+    <span class="shape s1"></span>
+    <span class="shape s2"></span>
+    <span class="shape s3"></span>
+    <span class="shape s4"></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo"><span>&lt;/&gt;</span> Diya</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Hi, I'm <span class="sparkle">✨</span></p>
+        <h1 class="display">Diya <span class="script">Anjana</span></h1>
+        <span class="pill">Computer Engineer · Data Science Enthusiast</span>
+        <p class="lead">I craft intelligent, scalable and beautifully crafted applications — from Flutter mobile apps to Python machine learning systems that solve real-world problems.</p>
+        <div class="typing-wrap">
+          <span class="typing-prefix">I build </span>
+          <span id="typing" class="typing"></span><span class="caret">|</span>
+        </div>
+        <div class="cta-row">
+          <a href="assets/resume/Diya_Anjana_Resume.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Download Resume</a>
+          <a href="#projects" class="btn btn-ghost"><i class="fa-solid fa-folder-open"></i> View Projects</a>
+          <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/Diya2711" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/diya-aniana-74ab89304" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:diyaanjana.ce19@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal" id="heroVisual">
+        <div class="blob"></div>
+        <div class="photo-frame tilt-3d">
+          <div class="photo-shine"></div>
+          <img src="assets/images/portrait.png" alt="Diya Anjana portrait" />
+        </div>
+        <div class="code-card glass">
+<pre><code><span class="c-key">const</span> <span class="c-var">engineer</span> = {
+  <span class="c-prop">code</span>: <span class="c-true">true</span>,
+  <span class="c-prop">coffee</span>: <span class="c-str">"☕"</span>,
+  <span class="c-prop">stack</span>: <span class="c-str">"Flutter · Python · ML"</span>,
+  <span class="c-prop">passion</span>: <span class="c-str">"Building things that matter"</span>
+};</code></pre>
+        </div>
+        <div class="floating-tag t1">{ }</div>
+        <div class="floating-tag t2">&lt;/&gt;</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">✦ About Me ✦</span>
+        <h2>I turn <em>ideas</em> into <em>impactful</em> solutions.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo glass reveal tilt-3d">
+          <div class="photo-shine"></div>
+          <img src="assets/images/about.png" alt="Diya Anjana" />
+        </div>
+        <div class="about-content reveal">
+          <p>I'm a Computer Engineer and MSc Data Science student passionate about building production-grade mobile and ML applications. I've delivered real-world systems at <strong>AMUL</strong> and <strong>Tech Elecon Pvt. Ltd.</strong>, translating complex problems into clean, user-focused solutions.</p>
+          <div class="info-cards">
+            <div class="info-card glass"><i class="fa-solid fa-location-dot"></i><div><span>Location</span><strong>Petlad, Gujarat</strong></div></div>
+            <div class="info-card glass"><i class="fa-solid fa-graduation-cap"></i><div><span>Education</span><strong>MSc Data Science</strong></div></div>
+            <div class="info-card glass"><i class="fa-solid fa-briefcase"></i><div><span>Status</span><strong>Open to Work</strong></div></div>
+          </div>
+          <div class="strengths">
+            <span class="chip">Problem Solver</span>
+            <span class="chip">Team Player</span>
+            <span class="chip">Fast Learner</span>
+            <span class="chip">Detail-Oriented</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">✦ Skills ✦</span>
+        <h2>Tools & Technologies I <em>love</em>.</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="tech-cards reveal">
+          <div class="tech glass"><i class="fa-brands fa-python"></i><span>Python</span></div>
+          <div class="tech glass"><i class="fa-solid fa-mobile-screen"></i><span>Flutter</span></div>
+          <div class="tech glass"><i class="fa-solid fa-bolt"></i><span>FastAPI</span></div>
+          <div class="tech glass"><i class="fa-solid fa-flask"></i><span>Flask</span></div>
+          <div class="tech glass"><i class="fa-solid fa-database"></i><span>MongoDB</span></div>
+          <div class="tech glass"><i class="fa-solid fa-leaf"></i><span>SQL</span></div>
+          <div class="tech glass"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+          <div class="tech glass"><i class="fa-brands fa-git-alt"></i><span>Git/GitHub</span></div>
+        </div>
+        <div class="bars reveal">
+          <div class="bar"><div class="bar-head"><span>Python & ML</span><span>92%</span></div><div class="track"><div class="fill" data-pct="92"></div></div></div>
+          <div class="bar"><div class="bar-head"><span>Flutter / Dart</span><span>90%</span></div><div class="track"><div class="fill" data-pct="90"></div></div></div>
+          <div class="bar"><div class="bar-head"><span>FastAPI / Flask</span><span>85%</span></div><div class="track"><div class="fill" data-pct="85"></div></div></div>
+          <div class="bar"><div class="bar-head"><span>SQL & Databases</span><span>82%</span></div><div class="track"><div class="fill" data-pct="82"></div></div></div>
+          <div class="bar"><div class="bar-head"><span>Data Visualization</span><span>80%</span></div><div class="track"><div class="fill" data-pct="80"></div></div></div>
+          <div class="bar"><div class="bar-head"><span>HTML / CSS / JS</span><span>88%</span></div><div class="track"><div class="fill" data-pct="88"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">✦ Featured Projects ✦</span>
+        <h2>Things I've <em>built</em>.</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project glass reveal">
+          <div class="thumb thumb-1"><span>PromptGenie</span></div>
+          <h3>PromptGenie</h3>
+          <p>AI-powered prompt engineering platform with JWT auth, email verification, and Gemini-powered prompt generation under 2s.</p>
+          <div class="tags"><span>Flutter</span><span>FastAPI</span><span>MongoDB</span><span>Gemini</span></div>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-outline" href="https://github.com/Diya2711/PromptGenie_backend.git" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            <a class="btn btn-sm btn-primary" href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+          </div>
+        </article>
+        <article class="project glass reveal">
+          <div class="thumb thumb-2"><span>Crop Predictor</span></div>
+          <h3>Crop Prediction System</h3>
+          <p>Smart agriculture mobile app with Flask ML backend recommending crops with 95%+ accuracy across 22 categories.</p>
+          <div class="tags"><span>Flutter</span><span>Flask</span><span>Scikit-learn</span><span>SQLite</span></div>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-outline" href="https://github.com/Diya2711" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            <a class="btn btn-sm btn-primary" href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+          </div>
+        </article>
+        <article class="project glass reveal">
+          <div class="thumb thumb-3"><span>Crop EDA</span></div>
+          <h3>Crop Recommendation Dashboard</h3>
+          <p>Interactive Streamlit dashboard with EDA on 2,200+ records, real-time ML predictions and 10+ visualizations.</p>
+          <div class="tags"><span>Python</span><span>Streamlit</span><span>Pandas</span><span>Seaborn</span></div>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-outline" href="https://github.com/Diya2711" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            <a class="btn btn-sm btn-primary" href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+          </div>
+        </article>
+        <article class="project glass reveal">
+          <div class="thumb thumb-4"><span>Pet Clinic</span></div>
+          <h3>Pet Clinic Management</h3>
+          <p>Cross-platform clinic system built at AMUL with Flutter & Firebase — role-based access, scheduling, digital records.</p>
+          <div class="tags"><span>Flutter</span><span>Firebase</span><span>Dart</span></div>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-outline" href="https://github.com/Diya2711/Pet_Clinic_management" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            <a class="btn btn-sm btn-primary" href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">✦ Experience ✦</span>
+        <h2>My <em>journey</em> so far.</h2>
+      </div>
+      <div class="timeline">
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <div class="t-head"><h3>Mobile Application Developer Intern</h3><span>Feb 2025 – May 2025</span></div>
+            <p class="t-org">AMUL · Gujarat, India</p>
+            <p>Built a Pet Clinic Management System with Flutter & Firebase, role-based access for 3+ user roles, and improved operational efficiency by 40%.</p>
+          </div>
+        </div>
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <div class="t-head"><h3>Flutter Developer Intern</h3><span>May 2024 – Jun 2024</span></div>
+            <p class="t-org">Tech Elecon Pvt. Ltd. · Gujarat, India</p>
+            <p>Engineered a School Management System for 500+ students, automating enrollment, scheduling, and timetable generation.</p>
+          </div>
+        </div>
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <div class="t-head"><h3>GenAI Powered Data Analytics — Job Simulation</h3><span>Certification</span></div>
+            <p class="t-org">TATA FORAGE / Tata Consultancy Services</p>
+            <p>Hands-on simulation applying GenAI tools to real-world data analytics problems.</p>
+          </div>
+        </div>
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <div class="t-head"><h3>Python Programming Certification</h3><span>Certification</span></div>
+            <p class="t-org">Skills India Digital</p>
+            <p>Comprehensive Python training covering core programming, data structures, and applied problem-solving.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">✦ Resume ✦</span>
+        <h2>Get the <em>full</em> story.</h2>
+      </div>
+      <div class="resume-card glass reveal">
+        <div class="resume-preview">
+          <i class="fa-regular fa-file-lines"></i>
+          <div>
+            <h3>Diya Anjana — Resume</h3>
+            <p>Computer Engineer · Data Science Enthusiast</p>
+          </div>
+        </div>
+        <div class="resume-actions">
+          <a href="assets/resume/Diya_Anjana_Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-regular fa-eye"></i> Preview PDF</a>
+          <a href="assets/resume/Diya_Anjana_Resume.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">✦ Contact ✦</span>
+        <h2>Let's build something <em>amazing</em> together.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <a class="contact-card glass" href="mailto:diyaanjana.ce19@gmail.com"><i class="fa-solid fa-envelope"></i><div><span>Email</span><strong>diyaanjana.ce19@gmail.com</strong></div></a>
+          <a class="contact-card glass" href="tel:+917096271101"><i class="fa-solid fa-phone"></i><div><span>Phone</span><strong>+91 70962 71101</strong></div></a>
+          <a class="contact-card glass" href="https://linkedin.com/in/diya-aniana-74ab89304" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i><div><span>LinkedIn</span><strong>diya-aniana</strong></div></a>
+          <a class="contact-card glass" href="https://github.com/Diya2711" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><div><span>GitHub</span><strong>Diya2711</strong></div></a>
+        </div>
+        <form class="contact-form glass reveal" id="contactForm" novalidate>
+          <div class="field"><label>Name</label><input type="text" name="name" required placeholder="Your name" /></div>
+          <div class="field"><label>Email</label><input type="email" name="email" required placeholder="you@example.com" /></div>
+          <div class="field"><label>Message</label><textarea name="message" rows="5" required placeholder="Tell me about your project..."></textarea></div>
+          <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Diya Anjana · Built with <i class="fa-solid fa-heart"></i> and lots of <i class="fa-solid fa-mug-hot"></i></p>
+      <div class="socials">
+        <a href="https://github.com/Diya2711" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/diya-aniana-74ab89304" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:diyaanjana.ce19@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
